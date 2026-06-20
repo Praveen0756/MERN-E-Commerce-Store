@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Flowbite theme */
+@import "flowbite/src/themes/default";
+
+/* Flowbite plugin */
+@plugin "flowbite/plugin";
+
+/* Scan Flowbite components */
+@source "../node_modules/flowbite";
+
+body {
+  background: #0f0f10;
+  color: #fff;
+}
+
+/* input,
+textarea,
+select {
+  color: #fff;
+} */
+/* input,
+textarea,
+select {
+  color: #000;
+} */
